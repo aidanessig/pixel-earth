@@ -1,5 +1,9 @@
-// Initialize the map
-const map = L.map('map').setView([40.7589, -73.9851], 13);
+// Initialize the map with world bounds restriction
+const map = L.map('map', {
+    minZoom: 3,
+    maxBounds: [[-90, -180], [90, 180]], 
+    maxBoundsViscosity: 1.0 
+}).setView([40.7589, -73.9851], 13);
 
 // Retro color palette - adjusted to reduce gray
 const RETRO_PALETTE = [
